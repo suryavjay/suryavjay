@@ -4,6 +4,10 @@ I'm a UT Austin student studying Statistics and Data Science and pursuing Plan I
 
 ## Selected Projects
 
+### [Citi Bike Demand Forecasting & Fleet Optimization](https://github.com/suryavjay/nyc-bike-demand-optimization)
+
+I used Python and DuckDB to analyze 6.8 million trips and forecast demand at 500 NYC stations. A simple average by hour and day type outperformed XGBoost on the test week. I used those forecasts to plan bike transfers with OR-Tools, reducing failed pickups and returns by 12.2% in simulation compared with leaving bikes in place.
+
 ### [Court Lab — NBA Forecasting](https://court-lab-nu.vercel.app)
 
 I built an NBA forecasting site with regularized logistic regression, opponent-adjusted team ratings, and timestamped injury-report context. I added explanations for predictions, chronological model evaluation, and an archive that preserves forecasts made before tipoff. [Source code (private)](https://github.com/suryavjay/court-lab).
