@@ -22,7 +22,7 @@ This is my fork of our [shared lab repository](https://github.com/safetylab24/Fu
 
 ### [Waypoint](https://github.com/suryavjay/waypoint-job-feed)
 
-Waypoint collects internship listings from community feeds and company job boards using Python and GitHub Actions. One challenge was figuring out when two listings were for the same job without accidentally filtering out separate openings. I wrote the matching logic, added a limit on retries when requests fail temporarily, and wrote regression tests for both.
+Waypoint is a Python pipeline that collects internship listings from community feeds and company job boards on a schedule using GitHub Actions. One of the trickier parts was identifying duplicate listings across sites without filtering out distinct openings at the same company.
 
 ### [Aptamer Database](https://github.com/Dkpg21/aptamers_db_project) (private)
 
