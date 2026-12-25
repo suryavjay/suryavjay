@@ -1,6 +1,6 @@
 # Hi, I'm Surya Vijay
 
-I'm a UT Austin student studying Statistics and Data Science and pursuing Plan II Honors. I'm interested in software engineering and machine learning.
+I'm a UT Austin student studying Statistics and Data Science and pursuing Plan II Honors. I'm interested in software engineering, quant trading, and machine learning.
 
 ## Selected Projects
 
